@@ -42,7 +42,7 @@ The `gemini-2.0-flash` model was officially retired by Google, and `gemini-2.5-f
 
 The chatbot after fixing the bugs: https://zai.free.je/c/
 
-Note
+### Note
 
 The config.php file is included with an empty API key field. You must add your own Gemini API key before running the project.
 
