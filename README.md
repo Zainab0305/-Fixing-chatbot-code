@@ -41,3 +41,9 @@ $model = 'gemini-3.6-flash';
 The `gemini-2.0-flash` model was officially retired by Google, and `gemini-2.5-flash` became unavailable to new users, so it was updated to the latest available model.
 
 The chatbot after fixing the bugs: https://zai.free.je/c/
+
+Note
+
+The config.php file is included with an empty API key field. You must add your own Gemini API key before running the project.
+
+Get your free API key from: https://aistudio.google.com/app/apikey
